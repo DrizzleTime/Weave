@@ -1,0 +1,25 @@
+
+
+.weave-word {
+  transition: background-color 0.2s ease;
+  cursor: pointer;
+}
+
+.weave-word:hover {
+  filter: brightness(0.95);
+}
+
+.weave-tooltip {
+  animation: weave-tooltip-fade-in 0.15s ease;
+}
+
+@keyframes weave-tooltip-fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
